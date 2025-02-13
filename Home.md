@@ -5,9 +5,10 @@
   - [ ] Faire en sorte que tous les paramètres utilisés soient fonctionnels
 - [ ] Pypi integration of the code
 - [ ] Cleaning and merging of the two dataset classes
-- [ ] Optimization of the conversion between Numpy array and Pytorch tensor : 
+- [ ] Optimization of the conversion to Pytorch tensor : 
   - [ ] Reducing the number of conversion from numpy array to pytorch tensor
   - [ ] Using pytorch methods from_numpy and to_numpy() instead on Tensor() instanciation for time optimization 
+  - [ ] check conversion from list to pytorch tensor
 - [ ] Adaptability of the evaluation metrics
   - [ ] Choosing at the instanciation of AbstractModel which metric is used for valid and test evaluate() method. Making it efficient 
   - [ ] Introducing classification metrics
