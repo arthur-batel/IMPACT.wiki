@@ -1,5 +1,3 @@
-Welcome to the IMPACT wiki!
-
 # Christmas wish list : 
 - [ ] Pypi integration of the code
 - [ ] Cleaning and merging of the two dataset classes
