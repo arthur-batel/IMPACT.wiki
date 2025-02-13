@@ -1,4 +1,4 @@
-# Christmas wish list : 
+# Christmas wish list for v2.0.0 : 
 - [ ] Pypi integration of the code
 - [ ] Cleaning and merging of the two dataset classes
 - [ ] Optimization of the conversion between Numpy array and Pytorch tensor : 
