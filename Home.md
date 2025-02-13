@@ -1,5 +1,8 @@
 # Christmas wish list for v2.0.0 : 
-- [ ] Create a class for parameters initialization with default params
+- [ ] Create a function for parameters initialization with default params
+  - [ ] Faire le trie dans les params qui ne sont jamais utilisés
+  - [ ] Créer une fonction avec les params nécessaires uniquement
+  - [ ] Faire en sorte que tous les paramètres utilisés soient fonctionnels
 - [ ] Pypi integration of the code
 - [ ] Cleaning and merging of the two dataset classes
 - [ ] Optimization of the conversion between Numpy array and Pytorch tensor : 
