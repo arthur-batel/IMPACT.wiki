@@ -5,6 +5,7 @@
   - [ ] Faire en sorte que tous les paramètres utilisés soient fonctionnels
 - [ ] Pypi integration of the code
 - [ ] Cleaning and merging of the two dataset classes
+- [ ] Optimize creation of Dataloaders
 - [ ] Optimization of the conversion to Pytorch tensor : 
   - [ ] Reducing the number of conversion from numpy array to pytorch tensor
   - [ ] Using pytorch methods from_numpy and to_numpy() instead on Tensor() instanciation for time optimization 
