@@ -11,6 +11,6 @@
   - [ ] Using pytorch methods from_numpy and to_numpy() instead on Tensor() instanciation for time optimization 
   - [ ] check conversion from list to pytorch tensor
 - [ ] Adaptability of the evaluation metrics
-  - [ ] Choosing at the instanciation of AbstractModel which metric is used for valid and test evaluate() method. Making it efficient 
+  - [x] Choosing at the instanciation of AbstractModel which metric is used for valid and test evaluate() method. Making it efficient 
   - [ ] Introducing classification metrics
 - [ ] Create a logo in the ReadMe
