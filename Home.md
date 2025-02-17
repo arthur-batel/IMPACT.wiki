@@ -12,7 +12,7 @@
   - [ ] check conversion from list to pytorch tensor
 - [ ] Adaptability of the evaluation metrics
   - [x] Choosing at the instanciation of AbstractModel which metric is used for valid and test evaluate() method. Making it efficient 
-  - [ ] Introducing classification metrics
+  - [x] Introducing classification metrics
   - [ ] Introducing ranking metrics
-  - [ ] making result display smooth
+  - [x] making result display smooth
 - [ ] Create a logo in the ReadMe
