@@ -16,3 +16,4 @@
   - [ ] Introducing ranking metrics
   - [x] making result display smooth
 - [ ] Create a logo in the ReadMe
+- [ ] Rename all the "students" into "users", "items" into "questions" and "dimension" into "category"
