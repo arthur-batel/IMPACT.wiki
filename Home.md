@@ -15,6 +15,6 @@
   - [x] Introducing classification metrics
   - [ ] Introducing ranking metrics
   - [x] making result display smooth
-- [ ] Create a logo in the ReadMe
+- [x] Create a logo in the ReadMe
 - [ ] Inverser prédictions et hyperparameter search in the jupyter notbook
 - [ ] Rename all the "students" into "users", "items" into "questions" and "dimension" into "category"
